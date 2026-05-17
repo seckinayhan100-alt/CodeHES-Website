@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies (yok ama her ihtimale karşı)
+node_modules/
+
+# Build artefacts
+dist/
+build/
+.cache/
+
+# Asset review manifest (Anthropic dahili)
+.asset-manifest.json
+.review-manifest.json

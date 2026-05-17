@@ -1,0 +1,14 @@
+# 1. Klasöre gir
+cd CodeHES-Website
+
+# 2. Git'i başlat ve remote ekle
+git init
+git remote add origin https://github.com/seckinayhan100-alt/CodeHES-Website.git
+
+# 3. Tüm dosyaları ekle
+git add .
+git commit -m "Initial commit: CodeHes site"
+
+# 4. Push
+git branch -M main
+git push -u origin main
